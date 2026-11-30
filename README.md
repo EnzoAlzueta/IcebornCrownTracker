@@ -2,11 +2,11 @@
 
 [![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/imkyril)
 
-An in-game crown display for **Monster Hunter World: Iceborne**. Check a spawn before combat using a notice with the monster’s name and crown category.
+Identify crown-sized monsters as they appear. In Core dev.21, Crowns settings include Notification size (40?200%), a preview, position, duration and crown filters.
 
 ![Mini gold Kulu-Ya-Ku and large silver Great Jagras notices. HUD preview with sample data.](assets/readme/hud-detail.png)
 
-**0.1.0-dev.2 — DX11 beta.** Each Iceborn Crown Tracker ZIP includes [Iceborn Suite Core](https://github.com/EnzoAlzueta/IcebornSuiteCore) dev.19 and can be installed on its own. [GitHub releases](https://github.com/EnzoAlzueta/IcebornCrownTracker/releases).
+**0.1.0-dev.2 — DX11 beta.** Each Iceborn Crown Tracker ZIP includes [Iceborn Suite Core](https://github.com/EnzoAlzueta/IcebornSuiteCore) dev.21 and can be installed on its own. [GitHub releases](https://github.com/EnzoAlzueta/IcebornCrownTracker/releases).
 
 [Install](#install) · [Controls](#default-controls) · [Language](#language) · [Validation](#validation) · [Build](#build-and-contribute)
 
@@ -22,20 +22,16 @@ Close the game. From Steam, choose **Manage → Browse local files**. Extract on
 
 | Your setup | ZIP to use |
 |---|---|
-| Clean game folder with no root loader | **Clean Install** includes the suite bootstrap. |
-| Stracker already loads plugins, or the suite bootstrap works | **Existing Loader** installs the files under `nativePC`. |
-| Adding a second tracker to this release | **Existing Loader** uses the same shared Core files. |
+| Clean game folder with no root loader | Copy nativePC and the root xinput9_1_0.dll from the ZIP. |
+| Stracker already loads plugins, or the suite bootstrap works | Copy only nativePC from the ZIP. |
+| Adding a second tracker to this release | Copy only nativePC. The shared Core files match across this release. |
 
 Keep any existing root loader, settings and hunt files. The standalone Damage Meter bootstrap loads only the meter. Running both mods requires a loader that also loads the suite adapter from `nativePC/plugins`. Keep newer shared files when adding an older package.
 
 ## Default controls
 
-| Key or setting | Action |
-|---|---|
-| F6 | Open Core settings, then select Crowns. |
-| Keep list visible | Keep notices on screen while the monster is present. |
-| Duration | Set the display time when the fixed list is off. |
-| F10 | Open Core settings alongside a legacy Damage Meter. |
+Open Settings (F6 by default) and select Crowns. Drag Notification size (%) between 40% and 200% to preview the size. Use Move HUD (M) to position the notice. The fixed list, temporary duration, opacity and crown filters are available on the Crowns tab.
+
 
 ## Choosing your filters
 
@@ -55,7 +51,7 @@ The threshold table covers 61 eligible species. Fixed-size and special encounter
 
 A live sampler classified three Great Jagras in event quest 67106 before combat. Fixed and timed displays, category filters and respawns passed isolated DX11 checks. On-screen notice timing in a guaranteed-crown encounter still needs player confirmation.
 
-Isolated DX11 rendering tests with Core dev.19 covered all 13 interface languages and the Latin American Spanish variant.
+Isolated DX11 rendering tests covered all 13 interface languages and the Latin American Spanish variant.
 
 ## Troubleshooting and removal
 
