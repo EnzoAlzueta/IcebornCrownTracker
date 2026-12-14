@@ -1,6 +1,6 @@
 [center][size=6][b]ICEBORN CROWN TRACKER[/b][/size]
 Mini gold • Large gold • Optional large silver
-[b]0.1.0-dev.2 — DX11 beta[/b]
+[b]0.1.0-dev.2 — DX11/DX12 beta[/b]
 
 [size=4][b]Spot a crown before committing to the hunt[/b][/size]
 Identify crown-sized monsters as they appear. Each notice pairs a monster name with a crown icon, so you can check a spawn before dealing damage.
@@ -16,7 +16,7 @@ Keep a fixed list while monsters are present, or show timed notices for 1–120 
 Move and scale the list and adjust foreground and background opacity independently.
 
 [size=4][b]Download[/b][/size]
-One standard ZIP for new installations and updates. Includes this tracker and Iceborn Suite Core dev.21.
+One standard ZIP for new installations and updates. Includes this tracker and Iceborn Suite Core dev.22.
 
 [size=4][b]Installation[/b][/size]
 Close the game and open the folder containing MonsterHunterWorld.exe (Steam → Manage → Browse local files).
@@ -34,12 +34,13 @@ Both gold categories are enabled by default. Enable Large silver crown to add la
 The HUD follows the game language selected in Steam. Supported languages are English, Spanish, Portuguese, French, German, Italian, Japanese, Korean, Simplified Chinese, Traditional Chinese, Russian, Polish and Arabic. Latin American Spanish uses Spanish menus and its own game text. Crown notices use the same localized monster names as Monster Info. To override detection, set Language under [ui] in nativePC/IcebornSuite/user/core.ini (for example, Language=es-419). Restart after editing the file.
 
 [size=4][b]Requirements and known limits[/b][/size]
-[b]Monster Hunter: World / Iceborne on Windows x64, supported Steam executable build 421810 and DirectX 11.[/b]
+[b]Monster Hunter: World / Iceborne on Windows x64, supported Steam executable build 421810 and DirectX 11 or DirectX 12.[/b]
 The threshold table covers 61 eligible species. Fixed-size and special encounters may be excluded. A size notice is a prediction. The game determines the crown awarded.
 
 [size=4][b]0.1.0-dev.2 validation[/b][/size]
 A live sampler classified three Great Jagras in event quest 67106 before combat. Fixed and timed displays, category filters and respawns passed isolated DX11 checks. On-screen notice timing in a guaranteed-crown encounter still needs player confirmation.
 Core dev.21 passed isolated DX11 settings, rendering and localization checks.
+Core dev.22 adds DirectX 12 support: the player confirmed the HUD in DX12 and DX11 in the game, and isolated DX12 rendering tests passed in both load orders with the Damage Meter.
 
 [size=4][b]Troubleshooting and removal[/b][/size]
 Check nativePC/IcebornSuite/user/core-dev5.log for the supported build and loaded modules. Preserve core.ini and the Damage Meter settings, history and hunt archive.
