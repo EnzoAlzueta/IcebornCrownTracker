@@ -6,7 +6,7 @@ Identify crown-sized monsters as they appear. In Core dev.21 and later, Crowns s
 
 ![Mini gold Kulu-Ya-Ku and large silver Great Jagras notices. HUD preview with sample data.](assets/readme/hud-detail.png)
 
-**0.1.0-dev.2 — DX11/DX12 beta.** Each Iceborn Crown Tracker ZIP includes [Iceborn Suite Core](https://github.com/EnzoAlzueta/IcebornSuiteCore) dev.22 and can be installed on its own. [GitHub releases](https://github.com/EnzoAlzueta/IcebornCrownTracker/releases).
+**0.1.0-dev.2 — DX11/DX12 beta.** Each Iceborn Crown Tracker ZIP includes [Iceborn Suite Core](https://github.com/EnzoAlzueta/IcebornSuiteCore) dev.24 and can be installed on its own. [GitHub releases](https://github.com/EnzoAlzueta/IcebornCrownTracker/releases).
 
 [Install](#install) · [Controls](#default-controls) · [Language](#language) · [Validation](#validation) · [Build](#build-and-contribute)
 
